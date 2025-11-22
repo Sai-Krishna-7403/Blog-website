@@ -1,0 +1,20 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+
+  <section class="contact-section">
+    <marquee direction="right"><h2>Contact Me</h2></marquee>
+    <p>Have questions, feedback, or collaboration ideas? Fill out the form below 👇</p><br>
+
+    <form class="contact-form">
+      <label>Enter your name</label>
+      <input type="text" placeholder="Your Name" required><br><br>
+      <label>Enter your email</label>
+      <input type="email" placeholder="Your Email" required><br><br>
+      <label>Enter your message below the textarea </label><br>
+      <textarea rows="5" placeholder="Your Message" required></textarea><br><br>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+{% endblock %}

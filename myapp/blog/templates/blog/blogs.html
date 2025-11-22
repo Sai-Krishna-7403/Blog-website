@@ -1,0 +1,22 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+
+  <section class="blog-section">
+    <h2>Blog Posts</h2>
+    <div class="blog-grid">
+      {% if contents %}
+    {% for post in contents|slice:":3" %}
+      <div class="blog-card">
+        <img src="{{post.image}}" alt="">
+        <h3>{{post.title}}</h3>
+        <p>{{post.content}}</p>
+        <a href="{% url 'detailed' id=post.id %}" class="read-more">Read More →</a>
+      </div>
+      {% endfor %}
+      {% else %}
+      <p>no content</p>
+      {% endif %}
+  </section>
+
+{% endblock %}
